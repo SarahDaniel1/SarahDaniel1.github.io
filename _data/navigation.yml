@@ -16,6 +16,9 @@ main:
 
   - title: "Teaching"
     url: /teaching/    
+
+    - title: "Book Project"
+    url: /Book Project/    
     
   #- title: "Portfolio"
   #  url: /portfolio/
